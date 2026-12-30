@@ -6,7 +6,7 @@
 
 | Entrada | Hoje | Plano | Progresso |
 |---|---|---|---|
-| ![Tela de entrada](telas/entrada.png) | ![Metas e refeições do dia](telas/hoje.png) | ![Plano semanal](telas/plano.png) | ![Evolução corporal](telas/progresso.png) |
+| <img src="telas/entrada.png" alt="Tela de entrada" width="190"> | <img src="telas/hoje.png" alt="Metas e refeições do dia" width="190"> | <img src="telas/plano.png" alt="Plano semanal" width="190"> | <img src="telas/progresso.png" alt="Evolução corporal" width="190"> |
 
 ## O problema
 Montar um cardápio que respeite metas, restrições e texturas dá trabalho toda semana. Uma IA sozinha faz isso rápido, mas pode errar conta ou ignorar uma alergia.
